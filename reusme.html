@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mustafa Raza Khan — Resume</title>
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap");
+    </style>
+    <!-- Font Awesome for icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <style>
+      :root {
+        --bg: #f7f7fb;
+        --card: #ffffff;
+        --ink: #1f2937;
+        --muted: #6b7280;
+        --brand: #2563eb;
+        --accent: #0ea5e9;
+        --line: #e5e7eb;
+      }
+      html,
+      body {
+        height: 100%;
+        margin: 0;
+        font-family: "Open Sans", sans-serif;
+        color: var(--ink);
+        background: linear-gradient(180deg, var(--bg), #eef2ff);
+        
+      }
+      .container {
+        max-width: 1280px;
+        margin: 36px auto;
+        padding: 0 10px;
+      }
+      .resume {
+        background: var(--card);
+        border: 1px solid var(--line);
+        box-shadow: 0 10px 30px rgba(17, 24, 39, 0.08);
+        border-radius: 5px;
+        overflow: hidden;
+        display: flex;
+        min-height: 100px;
+      }
+      .sidebar {
+        background:rgb(216, 181, 115);
+        color: white;
+        padding: 28px 24px 32px;
+        flex: 1 1 70rem;
+      }
+    
+    
+      .photo {
+        width: 120px;
+        height: 120px;
+        border-radius: 50%;
+        border: 1px solid ;
+        /* box-shadow: 0 10px 20px rgba(0, 0, 0, 0.25); */
+        margin-bottom: 18px;
+      }
+      .name {
+        font-size: 28px;
+        font-weight: bold;
+        letter-spacing: 0.2px;
+        font-family: cursive;
+        /* text-transform: uppercase; */
+      }
+      .role {
+        color: black;
+        font-weight: 600;
+        margin-top: 2px;
+      }
+      .section {
+        margin-top: 10px;
+      }
+      .section h3 {
+        font-size: 12px;
+        text-transform: uppercase;
+        letter-spacing: 1.5px;
+        color:white;
+        margin: 0 0 10px;
+      }
+      .kv {
+        margin: 8px 0;
+      }
+      .kv b {
+        display: block;
+        font-size: 12px;
+        color: white;
+        font-weight: 700;
+      }
+      .kv span {
+        display: block;
+        font-size: 14px;
+        color: #f3f4f6;
+      }
+      .pill {
+        display: inline-block;
+        padding: 6px 10px;
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        border-radius: 999px;
+        margin: 4px 6px 0 0;
+        font-size: 12px;
+        color: #e5e7eb;
+      }
+      .main {
+        padding: 28px 32px 32px;
+      }
+      .main h2 {
+        font-size: 14px;
+        text-transform: uppercase;
+        letter-spacing: 1.8px;
+        color: var(--brand);
+        margin: 2px 0 10px;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+      .main h2 i {
+        color: var(--accent);
+      }
+      .summary {
+        background: linear-gradient(180deg, #ffffff, #f8fafc);
+        /* border: 1px solid var(--line); */
+        border-radius: 14px;
+        padding: 14px 1px;
+      }
+      .grid-2 {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 14px;
+      }
+      .item {
+        border-left: 3px solid var(--accent);
+        padding-left: 12px;
+      }
+      .item h4 {
+        margin: 6px 0px;
+        font-size: 15px;
+        color: black;
+        text-decoration: underline !important;
+        /* font-weight:300; */
+      }
+      .item .meta {
+        font-size: 13px;
+        color: gray;
+        margin: 6px 0 6px;
+        font-weight: bolder;
+      }
+      .item ul {
+        margin: 0;
+        padding-left: 18px;
+      }
+      .chips {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+      }
+      .chip {
+        border: 1px solid var(--line);
+        border-radius: 999px;
+        padding: 6px 10px;
+        font-size: 13px;
+        background: #fff;
+      }
+      .footer {
+        margin-top: 24px;
+        font-size: 12px;
+        color: var(--muted);
+      }
+      a {
+        color: #006deb;
+        text-decoration: none;
+      }
+      a:hover {
+        text-decoration: underline;
+      }
+      /* Social Icons */
+      .social-icons {
+        margin-top: 10px;
+        display: flex;
+        gap: 12px;
+      }
+      .social-icons a {
+        color: #f9fafb;
+        font-size: 18px;
+      }
+      .social-icons a:hover {
+        color: var(--accent);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <article class="resume">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+          <div class="photo">
+            <img
+              src="profile.jpeg"
+              alt="Profile"
+              style="width: 100%; height: 100%; border-radius: 50%"
+            />
+          </div>
+          <div class="name">Mustafa Raza Khan</div>
+          <div class="role">Junior MERN Stack Developer</div>
+
+          <div class="section contact">
+            <h3>Contact</h3>
+            <div class="kv">
+              <b><i class="fas fa-phone"></i> Mobile</b>
+              <span>
+                <a href="tel:+917983884009">+91 79838 84009</a><br />
+              </span>
+            </div>
+            <div class="kv">
+              <b><i class="fas fa-envelope"></i> Email</b>
+              <span
+                ><a href="mailto:mrkec1994@gmail.com"
+                  >khanmustafarazaec1994@gmail.com</a
+                ></span
+              >
+            </div>
+            <div class="kv">
+              <b><i class="fab fa-linkedin"></i> LinkedIn</b>
+              <span
+                ><a
+                  href="https://www.linkedin.com/in/mustafaraza-khan-86034a153/"
+                  target="_blank"
+                  >/in/mustafaraza-khan</a
+                ></span
+              >
+            </div>
+            <div class="kv">
+              <b><i class="fab fa-linkedin"></i>GitHub</b>
+              <span
+                ><a href="https://github.com/khanmustafaraza" target="_blank"
+                  >https://github.com/khanmustafaraza</a
+                ></span
+              >
+            </div>
+          </div>
+
+          <section>
+            <h2 style="color: #2563eb;"><i class="fas fa-project-diagram" style="color: var(--accent);"></i> PROJECTS</h2>
+            <div class="item">
+              <h4>Buyo Store</h4>
+              <div>
+                <span>
+                  Live Demo
+                  <a href=""> https://your-live-link </a>
+                </span>
+              </div>
+              <div class="meta">React + Node.js + MongoDB</div>
+              <ul>
+                <li>
+                  Developed a full-stack e-commerce application with user
+                  authentication and role-based access.
+                </li>
+                <li>
+                  Implemented product catalog, shopping cart, order management,
+                  and admin dashboard.
+                </li>
+                <li>
+                  Used JWT authentication and RESTful APIs for secure data
+                  handling.
+                </li>
+                <li>
+                  <strong> Tech Stack:</strong>
+                  React, Node.js, Express.js, MongoDB, Tailwind CSS
+                </li>
+              </ul>
+            </div>
+
+            <div class="item">
+              <h4>Money Lending Management System (Full Stack)</h4>
+              <div class="meta">MERN Stack</div>
+              <ul>
+                <li>
+                  Created a system to manage borrowers, loans, and repayment
+                  records
+                </li>
+                <li>Designed REST APIs for transactions and reporting.</li>
+                <li>
+                  <strong> Tech Stack: </strong>
+
+                  React, Express.js, MongoDB.
+                </li>
+              </ul>
+            </div>
+               <div class="item">
+              <h4>Job Portal Application (MERN Stack)</h4>
+              <div class="meta">MERN Stack</div>
+              <ul>
+                <li>
+                  Developed a job portal enabling recruiters to post jobs and
+                  candidates to apply
+                </li>
+                <li>
+                  Implemented authentication, job listings, and application
+                  tracking features.
+                </li>
+                <li>
+                  <strong> Tech Stack: </strong>
+
+                  React, Express.js, MongoDB.
+                </li>
+              </ul>
+            </div>
+            <div class="item">
+              <h4>School ERP System (Full Stack)</h4>
+              <div class="meta">MERN Stack</div>
+              <ul>
+                <li>
+                  Built a school management system for students, teachers, and
+                  administrators
+                </li>
+                <li>
+                  Implemented student records, attendance tracking, and
+                  role-based dashboards
+                </li>
+                <li>
+                  <strong> Tech Stack: </strong>
+
+                  React, Express.js, MongoDB.
+                </li>
+              </ul>
+            </div>
+          </section>
+
+          <div class="section">
+            <h3>Languages</h3>
+            <span class="pill">Hindi</span>
+            <span class="pill">English</span>
+          </div>
+        </aside>
+
+        <!-- Main Content -->
+        <div class="main">
+          <section>
+            <h2><i class="fas fa-bullseye"></i> Professional Vision</h2>
+            <div class="summary">
+              Junior MERN Stack Developer with hands-on experience in building
+              full-stack web applications using React, Node.js, Express.js, and
+              MongoDB. Strong foundation in JavaScript, REST APIs, and
+              responsive UI development. Background in computer science and
+              teaching, with excellent problem-solving and communication skills.
+              Seeking an entry-level web developer role to contribute to
+              scalable and user-focused applications.
+            </div>
+          </section>
+
+          <section>
+            <h2><i class="fas fa-star"></i> Areas of Interest</h2>
+            <div class="chips">
+              <div class="chip">Machine Learning</div>
+              <div class="chip">Data Science</div>
+              <div class="chip">Artificial Intelligence</div>
+            </div>
+          </section>
+
+          <section>
+            <h2>
+              <i class="fas fa-graduation-cap"></i> Education Qualification
+            </h2>
+            <div class="grid-2">
+              <div class="item">
+                <h4>B.Tech</h4>
+                <div class="meta">
+                  Abdul Kalam Technical University Uttar Pradesh | 2012–2016
+                </div>
+              </div>
+              <div class="item">
+                <h4>Intermediate (12th)</h4>
+                <div class="meta">CBSE Board |2012</div>
+              </div>
+              <div class="item">
+                <h4>High School (10th)</h4>
+                <div class="meta">CBSE Board | 2010</div>
+              </div>
+            </div>
+          </section>
+
+          <section>
+            <h2><i class="fas fa-project-diagram"></i> Projects</h2>
+            <div class="item">
+              <h4>Personal Portfolio Website</h4>
+              <div class="meta">React + Node.js + MongoDB</div>
+              <ul>
+                <li>Built a personal portfolio website.</li>
+                <li>
+                  Integrated contact form with MongoDB backend for saving
+                  messages.
+                </li>
+              </ul>
+            </div>
+
+         
+          </section>
+
+          <section>
+            <h2><i class="fas fa-briefcase"></i> Work Experience</h2>
+            <div class="item">
+              <h4>MERN Stack Developer (Freelance)</h4>
+              <div class="meta">Self-Employed | 2020 – Present</div>
+              <ul>
+                <li>
+                  Developed and maintained full-stack web applications using the
+                  MERN stack.
+                </li>
+                <li>
+                  Built RESTful APIs using Node.js and Express.js and integrated
+                  them with React frontends.
+                </li>
+                <li>
+                  Designed and managed MongoDB databases for scalable
+                  applications.
+                </li>
+                <li>
+                  Collaborated with clients to gather requirements and deliver
+                  functional solutions
+                </li>
+                <li>Deployed applications using Netlify and Render.</li>
+              </ul>
+            </div>
+            <div class="item">
+              <h4>Computer Teacher/Instructor</h4>
+              <div class="meta">
+                XYZ Senior Secondary School, India | 2020 – Present
+              </div>
+              <ul>
+                <li>
+                  Teaching computer fundamentals and basic programming concepts.
+                </li>
+                <li>
+                  Developed strong communication, mentoring, and problem-solving
+                  skills.
+                </li>
+                <li>
+                  Experience explaining technical concepts in a clear and
+                  structured manner.
+                </li>
+              </ul>
+            </div>
+            <div class="item">
+              <h4>Frontend Web Developer</h4>
+              <div class="meta">ABC IT Solutions, India | 2017 – 2020</div>
+              <ul>
+                <li>
+                  Teaching computer fundamentals and basic programming concepts.
+                </li>
+                <li>
+                  Developed strong communication, mentoring, and problem-solving
+                  skills.
+                </li>
+                <li>
+                  Experience explaining technical concepts in a clear and
+                  structured manner.
+                </li>
+              </ul>
+            </div>
+            <div class="item">
+              <h4>Web Developer Intern</h4>
+              <div class="meta">ABC Technologies, India | 2016 – 2017</div>
+              <ul>
+                <li>
+                  Completed internship after B.Tech in Electronics &
+                  Communication
+                </li>
+                <li>Assisted in web application development and debugging</li>
+                <li>
+                  Gained hands-on experience with frontend technologies and
+                  development workflows
+                </li>
+              </ul>
+            </div>
+          </section>
+
+          <section>
+            <h2><i class="fas fa-cogs"></i> Teachnical Skills</h2>
+            <div class="chips">
+              <div
+                class="skills-container"
+                style="
+                  display: flex;
+                  flex-direction: column;
+                  gap: 8px;
+                  line-height: 1.5;
+                  padding: 10px;
+                  border-radius: 8px;
+                  background-color: #f9f9f9;
+                "
+              >
+                <div>
+                  <strong>Frontend:</strong> HTML, CSS, React, Bootstrap,
+                  Tailwind CSS
+                </div>
+                <div><strong>Programming Languages:</strong> JavaScript</div>
+                <div><strong>Backend:</strong> Node.js, Express.js</div>
+                <div><strong>Database:</strong> MongoDB</div>
+                <div><strong>APIs:</strong> REST API</div>
+                <div><strong>Tools:</strong> Git, GitHub, Netlify, Render</div>
+              </div>
+            </div>
+          </section>
+        </div>
+      </article>
+    </div>
+  </body>
+</html>
